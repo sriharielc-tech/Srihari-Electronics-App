@@ -23,7 +23,7 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-       - name: Install Android SDK
+      - name: Install Android SDK
         run: |
           SDKMANAGER=$(find "$ANDROID_HOME/cmdline-tools" -name sdkmanager -type f | head -n 1)
           yes | "$SDKMANAGER" --licenses
